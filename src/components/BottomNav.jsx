@@ -6,7 +6,7 @@ import {
 
 import { useNavigate, useLocation } from "react-router-dom";
 
-import "../styles/bottomNav.css";
+import "../styles/BottomNav.css";
 
 export default function BottomNav() {
 
