@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mobile-container {
+  width: 375px;
+  height: 812px;
+  margin: 30px auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.account-header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.account-header h2 {
+  font-size: 22px;
+  color: #333;
+}
+
+.profile-card {
+  background: #f8f8f8;
+  padding: 20px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  position: relative;
+}
+
+.avatar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.camera-icon {
+  position: absolute;
+  right: -2px;
+  bottom: 0;
+  width: 24px;
+  height: 24px;
+  background: #6c25ff;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+
+.user-details {
+  margin-left: 16px;
+}
+
+.user-details h3 {
+  font-size: 18px;
+  color: #222;
+}
+
+.user-details p {
+  margin-top: 5px;
+  color: #666;
+  font-size: 14px;
+}
+
+.description {
+  margin-top: 20px;
+  color: #555;
+  line-height: 1.7;
+  font-size: 14px;
+  border-bottom: 2px dashed #ddd;
+  padding-bottom: 20px;
+}
